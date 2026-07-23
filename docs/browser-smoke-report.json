@@ -1,0 +1,44 @@
+{
+  "release": "4.0.0",
+  "baselineRaf": {
+    "fps": 60.20594585616076,
+    "frames": 145,
+    "durationMs": 2408.4000000003725
+  },
+  "gameRaf": {
+    "fps": 60.30359742150135,
+    "frames": 145,
+    "durationMs": 2404.5
+  },
+  "rafRetention": 1.0016219588273538,
+  "engineFpsMedian": 60.00472453114259,
+  "renderCpuMsMedian": 0.25,
+  "renderCpuMsMax": 0.30000000074505806,
+  "ready": {
+    "loading": "All systems ready.",
+    "failures": [],
+    "runtimePlayer": "http://127.0.0.1:8766/assets/runtime/player-runtime.png",
+    "environmentAtlas": "http://127.0.0.1:8766/assets/runtime/environment-atlas.png",
+    "fxAtlas": "http://127.0.0.1:8766/assets/runtime/fx-atlas.png"
+  },
+  "state": {
+    "state": "playing",
+    "level": 1,
+    "health": 3,
+    "x": 246.065,
+    "y": 515,
+    "quality": 1,
+    "renderScale": 0.86,
+    "canvas": [
+      1032,
+      602
+    ],
+    "props": 16,
+    "breakables": 2,
+    "zones": 3,
+    "particles": 3,
+    "droppedSimulationTime": 0
+  },
+  "consoleErrors": [],
+  "consoleWarnings": []
+}
