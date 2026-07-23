@@ -232,6 +232,14 @@ export default function App() {
                   <span><strong>Reset saved progress</strong><small>Keeps your settings but clears unlocks, records, stars, and achievements</small></span>
                   <button id="resetProgressButton" className="compact-button danger-button" type="button">RESET</button>
                 </div>
+
+                <div className="setting-row danger-setting">
+                  <span><strong>Sign out</strong><small>Sign out of your account or leave guest mode</small></span>
+                  <button className="compact-button danger-button" type="button" onClick={async () => {
+                    if (user) { await logout(); }
+                    window.location.reload();
+                  }}>SIGN OUT</button>
+                </div>
               </div>
 
               <div className="panel-actions">
